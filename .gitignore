@@ -1,5 +1,7 @@
 clean_audio.m4a
-denoised_audio.wav
-noisy_audio.wav
-denoised_audio1.wav
+noisy_input_complex.wav
+noisy_input.wav
+denoised_phase_aware.wav
 .DS_Store
+*.wav
+*.m4a
