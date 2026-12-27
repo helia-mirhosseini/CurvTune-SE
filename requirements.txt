@@ -1,0 +1,34 @@
+
+# CurvTune-SE
+# Research dependencies
+
+# Deep learning
+torch
+
+# Numerical computing
+numpy
+scipy
+
+# Audio and signal processing
+librosa
+soundfile
+
+# Speech enhancement metrics
+pesq
+pystoi
+
+# Data processing and visualization
+pandas
+matplotlib
+
+# Model complexity analysis
+thop
+
+# Dataset management
+datasets
+
+# Utilities
+tqdm
+
+# Notebook environment
+jupyter
