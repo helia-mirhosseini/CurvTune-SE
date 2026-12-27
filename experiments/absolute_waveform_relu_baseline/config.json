@@ -1,0 +1,19 @@
+{
+  "experiment_name": "absolute_waveform_relu_baseline",
+  "sample_rate": 16000,
+  "segment_samples": 32000,
+  "batch_size": 8,
+  "num_workers": 2,
+  "epochs": 50,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 5.0,
+  "scheduler_patience": 3,
+  "scheduler_factor": 0.5,
+  "early_stopping_patience": 8,
+  "validation_speakers": [
+    "p226",
+    "p287"
+  ],
+  "seed": 42
+}
