@@ -1,0 +1,30 @@
+{
+  "experiment_name": "five_level_complex_relu_joint",
+  "sample_rate": 16000,
+  "n_fft": 512,
+  "hop_length": 128,
+  "win_length": 512,
+  "compression_alpha": 0.3,
+  "segment_samples": 32000,
+  "batch_size": 8,
+  "num_workers": 2,
+  "epochs": 50,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 5.0,
+  "scheduler_patience": 3,
+  "scheduler_factor": 0.5,
+  "early_stopping_patience": 8,
+  "lambda_complex": 1.0,
+  "lambda_time": 1.0,
+  "lambda_mrstft": 0.0,
+  "activation": "relu",
+  "learn_beta": false,
+  "learn_shift": false,
+  "mask_bound": null,
+  "validation_speakers": [
+    "p226",
+    "p287"
+  ],
+  "seed": 42
+}
